@@ -1,0 +1,142 @@
+html {
+  background: var(--night-deep);
+}
+
+body {
+  position: relative;
+  isolation: isolate;
+  background: var(--night-deep);
+  color: var(--text-main);
+  font-family: var(--sans);
+}
+
+.world-background {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 12% 15%, rgba(83,111,136,.18), transparent 40%),
+    radial-gradient(ellipse at 88% 55%, rgba(113,158,153,.10), transparent 40%),
+    linear-gradient(180deg, #101b32, #111c31 55%, #0b1428);
+}
+
+.world-glow {
+  position: absolute;
+  width: 65vw;
+  height: 65vw;
+  max-width: 850px;
+  max-height: 850px;
+  border-radius: 50%;
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: radial-gradient(circle, rgba(169,160,196,.09), transparent 68%);
+}
+
+.mist {
+  position: absolute;
+  width: 75vw;
+  height: 180px;
+  border-radius: 50%;
+  filter: blur(65px);
+  opacity: .15;
+  background: #8198b6;
+  animation: mist-drift 32s ease-in-out infinite alternate;
+}
+
+.mist-one {
+  top: 27%;
+  left: -25%;
+}
+
+.mist-two {
+  top: 70%;
+  right: -30%;
+  background: #718f9c;
+  animation-delay: -12s;
+}
+
+.star-field {
+  position: absolute;
+  inset: 0;
+  opacity: .24;
+  background-image:
+    radial-gradient(1px 1px at 12% 18%, #e4e1e8 50%, transparent 100%),
+    radial-gradient(1px 1px at 76% 32%, #d5c39b 50%, transparent 100%),
+    radial-gradient(1px 1px at 44% 68%, #e4e1e8 50%, transparent 100%),
+    radial-gradient(2px 2px at 91% 78%, #a9a0c4 50%, transparent 100%),
+    radial-gradient(1px 1px at 27% 86%, #e4e1e8 50%, transparent 100%);
+  background-size: 370px 330px;
+}
+
+.hero {
+  min-height: min(820px, calc(100svh - 72px));
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  isolation: isolate;
+  background-color: #101b32;
+  background-image:
+    url("../assets/images/pavilion-bg.png");
+  background-size: cover;
+  background-position: center 48%;
+  background-repeat: no-repeat;
+}
+
+.hero-shade {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(90deg, rgba(8,18,36,.72), rgba(8,18,36,.30) 55%, rgba(8,18,36,.08)),
+    linear-gradient(0deg, rgba(8,18,36,.44), transparent 42%, rgba(8,18,36,.10));
+}
+
+.realm {
+  position: relative;
+  background:
+    linear-gradient(180deg, rgba(16,27,50,.05), rgba(16,27,50,.18));
+}
+
+.realm::before {
+  content: "";
+  position: absolute;
+  width: min(700px, 80vw);
+  height: 1px;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(90deg, transparent, rgba(169,160,196,.32), transparent);
+}
+
+.workshop,
+.observatory,
+.constellation {
+  background: linear-gradient(180deg,
+    rgba(36,54,80,.22), rgba(16,27,50,.08));
+}
+
+.library {
+  background:
+    radial-gradient(ellipse at 50% 50%, rgba(52,91,90,.17), transparent 70%);
+}
+
+.studio {
+  background:
+    radial-gradient(ellipse at 75% 50%, rgba(169,160,196,.12), transparent 60%);
+}
+
+.gateway {
+  background:
+    radial-gradient(ellipse at 50% 40%, rgba(83,111,136,.22), transparent 65%),
+    linear-gradient(180deg, transparent, rgba(11,20,40,.7));
+}
+
+@keyframes mist-drift {
+  from { transform: translateX(-4%) translateY(0); }
+  to { transform: translateX(9%) translateY(25px); }
+                    }
+             
