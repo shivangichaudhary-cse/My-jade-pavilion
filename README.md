@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://shivangichaudhary-cse.github.io/My-jade-pavilion/redesign/"><strong>View Live Website</strong></a>
+  <a href="https://shivangichaudhary-cse.github.io/My-jade-pavilion/"><strong>View Live Website</strong></a>
   ·
   <a href="#how-it-is-made"><strong>How It Is Made</strong></a>
   ·
