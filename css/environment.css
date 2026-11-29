@@ -80,7 +80,7 @@ body {
   isolation: isolate;
   background-color: #101b32;
   background-image:
-    url("../../assets/images/pavilion-bg.png");
+    url("../assets/images/pavilion-bg.png");
   background-size: cover;
   background-position: center 48%;
   background-repeat: no-repeat;
