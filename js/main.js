@@ -36,30 +36,3 @@ if ("IntersectionObserver" in window) {
 } else {
   revealItems.forEach((item) => item.classList.add("is-visible"));
 }
-
-// Gentle pointer parallax on the moon and distant scenery.
-// Disabled on touch-first devices and for reduced-motion preferences.
-const motionAllowed = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-const finePointer = window.matchMedia("(pointer: fine)").matches;
-
-if (motionAllowed && finePointer) {
-  const hero = document.querySelector(".hero");
-  const moon = document.querySelector(".moon");
-  const backMountain = document.querySelector(".mountain-back");
-
-  hero?.addEventListener("pointermove", (event) => {
-    const bounds = hero.getBoundingClientRect();
-    const x = (event.clientX - bounds.left) / bounds.width - 0.5;
-    const y = (event.clientY - bounds.top) / bounds.height - 0.5;
-
-    if (moon) moon.style.transform = `translate(${x * 12}px, ${y * 8}px)`;
-    if (backMountain) backMountain.style.transform =
-      `translate(${x * -9}px, ${-70 + y * -5}px) scale(1.03)`;
-  });
-
-  hero?.addEventListener("pointerleave", () => {
-    if (moon) moon.style.transform = "";
-    if (backMountain) backMountain.style.transform = "";
-  });
-                                             }
-  
