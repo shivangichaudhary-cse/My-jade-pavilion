@@ -1,3 +1,4 @@
+
 @media (max-width: 950px) {
   .main-nav {
     gap: 15px;
@@ -103,15 +104,13 @@
     display: none;
   }
 
+  /* Mobile cinematic hero */
   .hero {
-    min-height: 730px;
     min-height: max(690px, calc(100svh - 66px));
     max-height: 900px;
-
-    /* Mobile hero image framing */
-    background-size: contain !important;
-    background-position: center center !important;
-    background-repeat: no-repeat !important;
+    background-size: auto 82%;
+    background-position: 45% center;
+    background-repeat: no-repeat;
     background-color: #101b32;
   }
 
@@ -311,4 +310,5 @@
     opacity: 1;
     transform: none;
   }
-                     }
+  }
+    
