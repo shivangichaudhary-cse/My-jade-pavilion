@@ -172,11 +172,13 @@ The final contact panel invites thoughtful collaboration and provides an email l
 
 This website is intentionally built from browser-native technologies rather than a framework. The browser loads an HTML document, applies stylesheets, downloads the local pavilion artwork and optional external fonts/widgets, then runs small scripts for interaction.
 
+**Artwork disclosure:** The pavilion artwork used for the hero background is AI-generated. It is used as part of the portfolio's visual identity.
+
 ```mermaid
 flowchart TD
     Visitor[Visitor's browser] --> Document[HTML document]
     Document --> Styles[CSS stylesheets]
-    Document --> Artwork[Local pavilion artwork]
+    Document --> Artwork[AI-generated local pavilion artwork]
     Document --> Fonts[Google Fonts]
     Document --> Widgets[GitHub activity widgets]
     Document --> Scripts[Vanilla JavaScript]
@@ -263,7 +265,7 @@ My-jade-pavilion/
 ├── assets/
 │   └── images/
 │       ├── .gitkeep
-│       └── pavilion-bg.png    # Hero artwork
+│       └── pavilion-bg.png    # AI-generated hero artwork
 └── redesign/
     ├── index.html             # Modular redesign page
     ├── css/
