@@ -140,3 +140,8 @@ body {
   to { transform: translateX(9%) translateY(25px); }
                     }
              
+.hero {
+  background-image: url("../../assets/images/pavilion-bg.png") !important;
+  background-size: cover !important;
+  background-position: center !important;
+}
