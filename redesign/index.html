@@ -1,1 +1,366 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101b32">
+  <meta name="description" content="Enter the Jade Pavilion — Souya's personal world of computing, research, learning and art.">
+  <title>Souya — The Jade Pavilion</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/environment.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+  <div class="world-background" aria-hidden="true">
+    <div class="world-glow"></div>
+    <div class="mist mist-one"></div>
+    <div class="mist mist-two"></div>
+    <div class="star-field"></div>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Souya home">
+      <span class="brand-symbol">玉</span>
+      <span>SOUYA<span class="brand-dot">.</span></span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Open navigation"
+      aria-expanded="false" aria-controls="main-navigation">
+      <span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+      <a href="#courtyard">Courtyard</a>
+      <a href="#workshop">Workshop</a>
+      <a href="#library">Library</a>
+      <a href="#observatory">Observatory</a>
+      <a href="#studio">Studio</a>
+    </nav>
+
+    <a class="header-link" href="https://github.com/shivangichaudhary-cse"
+      target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+  </header>
+
+  <main>
+    <!-- THE ENTRANCE -->
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow"><span></span> A PERSONAL DIGITAL ARCHIVE</p>
+        <h1>Welcome to<br><em>the Jade Pavilion.</em></h1>
+        <p class="hero-intro">
+          A curious mind, a little cold coffee,
+          and a world of things left to discover.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#courtyard">
+            Enter the Pavilion <span>↗</span>
+          </a>
+          <a class="quiet-link" href="#workshop">Explore my work ↓</a>
+        </div>
+      </div>
+
+      <div class="hero-inscription">
+        <span>知 · 探 · 創</span>
+        <i></i>
+        <small>KNOWLEDGE · EXPLORATION · CREATION</small>
+      </div>
+      <span class="hero-scroll">SCROLL TO EXPLORE ↓</span>
+    </section>
+
+    <!-- THE COURTYARD -->
+    <section class="realm courtyard section-space" id="courtyard">
+      <div class="section-heading reveal">
+        <span class="section-index">01 / THE COURTYARD</span>
+        <span class="section-ornament">✧</span>
+      </div>
+
+      <div class="courtyard-grid">
+        <div class="courtyard-title reveal">
+          <p class="overline">A PERSON BEHIND THE PROJECTS</p>
+          <h2>Curious by nature.<br><em>Builder by practice.</em></h2>
+        </div>
+
+        <div class="courtyard-copy reveal">
+          <p>
+            I'm Souya, a Computer Science undergraduate exploring
+            AI/ML, research, programming and the creative side of technology.
+          </p>
+          <p>
+            I like understanding why things work before reaching
+            for the implementation. Outside code: art, design,
+            languages and a suspicious amount of cold coffee.
+          </p>
+          <a class="text-arrow" href="https://github.com/shivangichaudhary-cse"
+            target="_blank" rel="noopener noreferrer">
+            Find me on GitHub ↗
+          </a>
+        </div>
+      </div>
+
+      <div class="interest-ribbon reveal">
+        <span>COMPUTING</span><i>✦</i>
+        <span>RESEARCH</span><i>✦</i>
+        <span>LANGUAGES</span><i>✦</i>
+        <span>VISUAL ARTS</span><i>✦</i>
+        <span>IDEAS</span>
+      </div>
+    </section>
+
+    <!-- THE WORKSHOP -->
+    <section class="realm workshop section-space" id="workshop">
+      <div class="section-heading reveal">
+        <div>
+          <span class="section-index">02 / THE WORKSHOP</span>
+          <h2>Things I've <em>built.</em></h2>
+        </div>
+        <p class="section-description">
+          Small systems, experiments and the occasional detective mystery.
+        </p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card project-feature reveal">
+          <div class="project-art art-arcs">
+            <span class="art-index">01</span>
+            <div class="arc-orbit"></div>
+            <div class="arc-core">?</div>
+            <span class="art-caption">A CASE OF LOGIC</span>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">PYTHON <span>·</span> INTERACTIVE LOGIC</div>
+            <h3>Golden Arcs</h3>
+            <p>A text-based detective mystery with searchable rooms,
+              suspects, evidence collection and conditional accusations.</p>
+            <div class="tag-row">
+              <span>OOP</span><span>Sets</span><span>Lambda</span>
+              <span>Function dispatch</span>
+            </div>
+            <a class="text-arrow" href="https://github.com/shivangichaudhary-cse/Golden-Arcs"
+              target="_blank" rel="noopener noreferrer">Explore repository ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-art art-perceptron">
+            <span class="art-index">02</span>
+            <div class="network-art">
+              <i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <span class="art-caption">LEARNING FROM DATA</span>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">PYTHON <span>·</span> MACHINE LEARNING</div>
+            <h3>Single-Layer Perceptron</h3>
+            <p>An educational binary classifier implemented from scratch,
+              with preprocessing and evaluation.</p>
+            <div class="tag-row">
+              <span>Classification</span><span>Scaling</span><span>Evaluation</span>
+            </div>
+            <a class="text-arrow" href="https://github.com/shivangichaudhary-cse/RE-SINGLE-LAYER-PERCEPTRON"
+              target="_blank" rel="noopener noreferrer">Explore repository ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-art art-tourism">
+            <span class="art-index">03</span>
+            <div class="map-orbit"></div>
+            <span class="map-star">✦</span>
+            <span class="art-caption">A JOURNEY IN DATA</span>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">PYTHON <span>·</span> DATA MANAGEMENT</div>
+            <h3>Tourism &amp; Travel Management</h3>
+            <p>A modular command-line system for tours, customers,
+              bookings and guide records.</p>
+            <div class="tag-row">
+              <span>OOP</span><span>Pandas</span><span>CSV</span><span>Matplotlib</span>
+            </div>
+            <a class="text-arrow" href="https://github.com/shivangichaudhary-cse/Tourism-and-travel-management-system"
+              target="_blank" rel="noopener noreferrer">Explore repository ↗</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="section-footer reveal">
+        <span>MORE EXPERIMENTS ARE IN THE MAKING</span>
+        <a href="https://github.com/shivangichaudhary-cse?tab=repositories"
+          target="_blank" rel="noopener noreferrer">All repositories ↗</a>
+      </div>
+    </section>
+
+    <!-- THE LIBRARY -->
+    <section class="realm library section-space" id="library">
+      <div class="library-frame reveal">
+        <div class="library-intro">
+          <span class="section-index">03 / THE LIBRARY</span>
+          <h2>Questions worth<br><em>looking into.</em></h2>
+          <p>
+            Research is a practice of asking better questions,
+            reading carefully, testing ideas and documenting
+            what survives.
+          </p>
+          <a class="button button-outline" href="mailto:eng.shivangichaudhary@gmail.com">
+            Discuss an idea ↗
+          </a>
+        </div>
+
+        <div class="archive-list">
+          <a href="#library">
+            <span>01</span>
+            <div><strong>Artificial Intelligence</strong>
+              <small>Models, methods &amp; applications</small></div>
+            <b>↗</b>
+          </a>
+          <a href="#library">
+            <span>02</span>
+            <div><strong>Machine Learning</strong>
+              <small>Algorithms &amp; experimentation</small></div>
+            <b>↗</b>
+          </a>
+          <a href="#library">
+            <span>03</span>
+            <div><strong>Computational Systems</strong>
+              <small>How systems behave and scale</small></div>
+            <b>↗</b>
+          </a>
+          <a href="#library">
+            <span>04</span>
+            <div><strong>Human–Technology Interaction</strong>
+              <small>People, patterns &amp; design</small></div>
+            <b>↗</b>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE OBSERVATORY -->
+    <section class="realm observatory section-space" id="observatory">
+      <div class="section-heading reveal">
+        <div>
+          <span class="section-index">04 / THE OBSERVATORY</span>
+          <h2>Currently <em>exploring.</em></h2>
+        </div>
+        <p class="section-description">
+          A living snapshot of what I'm learning, supported by notes,
+          exercises and projects.
+        </p>
+      </div>
+
+      <div class="learning-grid">
+        <article class="learning-card reveal">
+          <span class="learning-symbol">⌘</span>
+          <span class="learning-index">01 / COMPUTING</span>
+          <h3>Programming</h3>
+          <p>Python, data structures, SQL and the foundations
+            of software development.</p>
+        </article>
+        <article class="learning-card reveal">
+          <span class="learning-symbol">◈</span>
+          <span class="learning-index">02 / INTELLIGENCE</span>
+          <h3>AI &amp; Machine Learning</h3>
+          <p>Mathematical foundations, data preparation,
+            models and experimentation.</p>
+        </article>
+        <article class="learning-card reveal">
+          <span class="learning-symbol">文</span>
+          <span class="learning-index">03 / LANGUAGE</span>
+          <h3>Japanese</h3>
+          <p>Hiragana, Katakana, vocabulary, grammar,
+            listening and practice.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- THE STUDIO -->
+    <section class="realm studio section-space" id="studio">
+      <div class="studio-frame reveal">
+        <div class="studio-copy">
+          <span class="section-index">05 / THE STUDIO</span>
+          <h2>Not everything<br>needs to be <em>code.</em></h2>
+          <p>
+            Visual art, graphic design, illustration and all the
+            little experiments that make a space feel personal.
+          </p>
+          <span class="studio-note">A SPACE FOR CREATION · 花</span>
+        </div>
+        <div class="studio-art">
+          <div class="studio-ring ring-one"></div>
+          <div class="studio-ring ring-two"></div>
+          <div class="studio-center">花</div>
+          <span class="studio-label label-one">ART</span>
+          <span class="studio-label label-two">IDEAS</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE CONSTELLATION -->
+    <section class="realm constellation section-space" id="statistics">
+      <div class="section-heading reveal">
+        <div>
+          <span class="section-index">06 / THE CONSTELLATION</span>
+          <h2>A little <em>activity.</em></h2>
+        </div>
+        <p class="section-description">
+          My GitHub activity, in its natural habitat.
+        </p>
+      </div>
+
+      <div class="stats-grid reveal">
+        <div class="stats-panel">
+          <img src="https://github-readme-stats.vercel.app/api?username=shivangichaudhary-cse&amp;show_icons=true&amp;hide_border=true&amp;bg_color=101B32&amp;title_color=D5C39B&amp;text_color=E4E1E8"
+            alt="GitHub profile statistics" loading="lazy">
+        </div>
+        <div class="stats-panel">
+          <img src="https://github-readme-streak-stats.herokuapp.com/?user=shivangichaudhary-cse&amp;hide_border=true&amp;background=101B32&amp;ring=D5C39B&amp;fire=D5C39B&amp;currStreakLabel=E4E1E8"
+            alt="GitHub contribution streak" loading="lazy">
+        </div>
+        <div class="stats-panel stats-wide">
+          <img src="https://github-readme-activity-graph.vercel.app/graph?username=shivangichaudhary-cse&amp;bg_color=101B32&amp;color=E4E1E8&amp;line=719E99&amp;point=D5C39B&amp;area=true&amp;hide_border=true"
+            alt="GitHub activity graph" loading="lazy">
+        </div>
+      </div>
+      <p class="stats-note">Statistics are supplied by third-party services and may occasionally be unavailable.</p>
+    </section>
+
+    <!-- THE GATEWAY -->
+    <section class="gateway section-space" id="contact">
+      <div class="gateway-inner reveal">
+        <span class="gateway-symbol">✧</span>
+        <span class="section-index">THE GATEWAY</span>
+        <h2>Have something<br><em>interesting in mind?</em></h2>
+        <p>
+          I'm always happy to explore a good question,
+          thoughtful collaboration or an interesting idea.
+        </p>
+        <a class="button button-primary" href="mailto:eng.shivangichaudhary@gmail.com">
+          Say hello ↗
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#home">
+      <span class="brand-symbol">玉</span>
+      <span>SOUYA<span class="brand-dot">.</span></span>
+    </a>
+    <span>Made with curiosity &amp; a little imagination.</span>
+    <a class="back-top" href="#home">RETURN TO THE ENTRANCE ↑</a>
+  </footer>
+
+  <script src="js/atmosphere.js"></script>
+  <script src="js/main.js"></script>
+</body>
+  </html>
+  
