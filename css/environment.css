@@ -107,31 +107,12 @@ body {
 
 .workshop,
 .observatory,
-.constellation {
-  background:
-    radial-gradient(
-      ellipse at 50% 0%,
-      rgba(83, 111, 136, 0.09),
-      transparent 68%
-    );
-}
-
-.library {
-  background:
-    radial-gradient(ellipse at 50% 50%, rgba(52,91,90,.17), transparent 70%);
-}
-
-.studio {
-  background:
-    radial-gradient(ellipse at 75% 50%, rgba(169,160,196,.12), transparent 60%);
-}
-
+.constellation,
+.library,
+.studio,
 .gateway {
-  background:
-    radial-gradient(ellipse at 50% 40%, rgba(83,111,136,.22), transparent 65%),
-    linear-gradient(180deg, transparent, rgba(11,20,40,.7));
+  background: transparent;
 }
-
 @keyframes mist-drift {
   from { transform: translateX(-4%) translateY(0); }
   to { transform: translateX(9%) translateY(25px); }
