@@ -141,12 +141,22 @@
   border-radius: var(--radius-md);
   background: linear-gradient(150deg, rgba(36,54,80,.76), rgba(16,27,50,.88));
   box-shadow: var(--shadow-soft);
-  transition: transform .35s var(--ease), border-color .35s ease;
+  transition: transform .35s var(--ease), border-color .35s ease, box-shadow .35s ease;
 }
 
 .project-card:hover {
   transform: translateY(-7px);
   border-color: rgba(213,195,155,.48);
+  box-shadow: var(--shadow-soft), 0 0 24px rgba(213,195,155,.12);
+}
+
+.project-card:active {
+  transform: translateY(-2px) scale(.99);
+}
+
+.project-card:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
 }
 
 .project-art {
