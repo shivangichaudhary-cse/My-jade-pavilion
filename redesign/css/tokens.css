@@ -1,0 +1,54 @@
+
+:root {
+  /* Celestial colour palette */
+  --night: #101b32;
+  --night-deep: #0b1428;
+  --blue: #243650;
+  --mountain: #536f88;
+  --jade: #719e99;
+  --jade-deep: #345b5a;
+  --lavender: #a9a0c4;
+  --lavender-light: #c8c1dc;
+  --moon: #e4e1e8;
+  --mist: #cbd0df;
+  --gold: #d5c39b;
+
+  /* Text */
+  --text-main: #e4e1e8;
+  --text-soft: #c0c5d3;
+  --text-muted: #929db2;
+  --text-dark: #243650;
+
+  /* Surfaces */
+  --surface: rgba(29, 47, 70, 0.68);
+  --surface-light: rgba(194, 199, 218, 0.09);
+  --surface-strong: rgba(16, 27, 50, 0.92);
+  --glass-border: rgba(207, 208, 226, 0.17);
+
+  /* Typography */
+  --serif: "Cormorant Garamond", Georgia, serif;
+  --sans: "DM Sans", Arial, sans-serif;
+
+  /* Layout */
+  --page-width: 1200px;
+  --page-gutter: clamp(22px, 6vw, 90px);
+
+  /* Spacing */
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 28px;
+  --space-lg: 48px;
+  --space-xl: 76px;
+  --space-2xl: 112px;
+
+  /* Details */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 26px;
+  --radius-pill: 999px;
+
+  --shadow-soft: 0 18px 55px rgba(2, 8, 23, 0.22);
+  --shadow-glow: 0 0 55px rgba(169, 160, 196, 0.10);
+
+  --ease: cubic-bezier(.2, .7, .2, 1);
+}
