@@ -104,13 +104,13 @@
     display: none;
   }
 
-  /* Mobile cinematic hero */
+    /* Mobile cinematic hero */
   .hero {
     min-height: max(690px, calc(100svh - 66px));
     max-height: 900px;
-    background-size: auto 82%;
-    background-position: 45% center;
-    background-repeat: no-repeat;
+    background-size: auto 100% !important;
+    background-position: 55% center !important;
+    background-repeat: no-repeat !important;
     background-color: #101b32;
   }
 
