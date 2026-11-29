@@ -107,7 +107,12 @@
     min-height: 730px;
     min-height: max(690px, calc(100svh - 66px));
     max-height: 900px;
-    background-position: 42% center;
+
+    /* Mobile hero image framing */
+    background-size: contain !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-color: #101b32;
   }
 
   .hero-shade {
@@ -306,5 +311,4 @@
     opacity: 1;
     transform: none;
   }
-    }
-    
+                     }
