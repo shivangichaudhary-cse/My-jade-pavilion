@@ -97,26 +97,23 @@ body {
 
 .realm {
   position: relative;
-  background:
-    linear-gradient(180deg, rgba(16,27,50,.05), rgba(16,27,50,.18));
+  background: transparent;
 }
 
+/* Soft atmospheric transitions — no hard section boundaries */
 .realm::before {
-  content: "";
-  position: absolute;
-  width: min(700px, 80vw);
-  height: 1px;
-  top: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  background: linear-gradient(90deg, transparent, rgba(169,160,196,.32), transparent);
+  display: none;
 }
 
 .workshop,
 .observatory,
 .constellation {
-  background: linear-gradient(180deg,
-    rgba(36,54,80,.22), rgba(16,27,50,.08));
+  background:
+    radial-gradient(
+      ellipse at 50% 0%,
+      rgba(83, 111, 136, 0.09),
+      transparent 68%
+    );
 }
 
 .library {
