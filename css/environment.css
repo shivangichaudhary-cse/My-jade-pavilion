@@ -37,11 +37,11 @@ body {
 
 .mist {
   position: absolute;
-  width: 75vw;
-  height: 180px;
+  width: 90vw;
+  height: 280px;
   border-radius: 50%;
-  filter: blur(65px);
-  opacity: .15;
+  filter: blur(100px);
+  opacity: .09;
   background: #8198b6;
   animation: mist-drift 32s ease-in-out infinite alternate;
 }
