@@ -25,6 +25,19 @@
   --surface-strong: rgba(16, 27, 50, 0.92);
   --glass-border: rgba(207, 208, 226, 0.17);
 
+    /* DAY / NIGHT THEME SYSTEM */
+
+  --page-bg: #101b32;
+  --page-text: #e9e5d9;
+  --page-text-soft: #c0c5d3;
+  --page-text-muted: #929db2;
+  --page-accent: #7895bd;
+  --page-jade: #719e99;
+  --page-highlight: #d5c39b;
+  --page-surface: rgba(29, 47, 70, 0.68);
+  --page-border: rgba(207, 208, 226, 0.17);
+  --page-shadow: 0 18px 55px rgba(2, 8, 23, 0.22);
+
   /* Typography */
   --serif: "Cormorant Garamond", Georgia, serif;
   --sans: "DM Sans", Arial, sans-serif;
@@ -51,4 +64,19 @@
   --shadow-glow: 0 0 55px rgba(169, 160, 196, 0.10);
 
   --ease: cubic-bezier(.2, .7, .2, 1);
+}
+/* DAY THEME */
+:root[data-theme="day"] {
+  color-scheme: light;
+
+  --page-bg: #f4eedf;
+  --page-text: #24364e;
+  --page-text-soft: #637386;
+  --page-text-muted: #84909c;
+  --page-accent: #9bbacb;
+  --page-jade: #779a88;
+  --page-highlight: #b99b63;
+  --page-surface: rgba(255, 252, 243, 0.78);
+  --page-border: rgba(70, 91, 110, 0.16);
+  --page-shadow: 0 18px 55px rgba(45, 57, 72, 0.12);
 }
